@@ -1,11 +1,11 @@
 ---
-const headerName = ["Proyectos", "Stack", "Contacto"];
+const headerLinkName = ["Proyectos", "Stack", "Contacto"];
 ---
 
 {
-  headerName.map((label) => (
+  headerLinkName.map((label) => (
     <div>
-      <a href="#">
+      <a href={`#${label}`}>
         <span class="opacity-80">{label}</span>
       </a>
     </div>
