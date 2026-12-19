@@ -6,50 +6,52 @@ import IconCoffe from "../../assets/coffee.svg";
 import IconCheck from "../../assets/check.svg";
 ---
 
-<section class="grid grid-cols-1 md:grid-cols-[2fr_1fr] gap-8 mt-15">
-  <!-- Columna izquierda: presentacion -->
-  <header class="flex flex-col gap-4">
-    <span class="flex justify-center items-center gap-1  bg-slate-800/50 border-slate-600 border-2 rounded-2xl p-2 w-fit text-xs">
-      <IconCheck class="w-3.5 h-3.5 text-emerald-400" />
-      Disponible para colaborar
-    </span>
+<main class="max-w-5xl mx-auto w-full px-6">
+  <section class="grid grid-cols-1 md:grid-cols-[2fr_1fr] gap-8 mt-15 mb-15">
+    <!-- Columna izquierda: presentacion -->
+    <header class="flex flex-col gap-4">
+      <span class="flex justify-center items-center gap-1 bg-slate-800/50 border-slate-600 border-2 rounded-2xl p-2 w-fit text-xs">
+        <IconCheck class="w-3.5 h-3.5 text-emerald-400" />
+        Disponible para colaborar
+      </span>
 
-    <h1 class="text-5xl font-bold mb-5 mt-5">
-      Hola, soy <span class="text-blue-500">Cesar Daniel</span>.
-    </h1>
+      <h1 class="text-5xl font-bold mb-5 mt-5">
+        Hola, soy <span class="text-blue-500">Cesar Daniel</span>.
+      </h1>
 
-    <p class="opacity-80 text-xl mb-5">
-      Desarrollador autodidacta apasionado por diseñar APIs limpias, interfaces
-      fluidas y herramientas prácticas que resuelven problemas reales con código
-      mantenible.
-    </p>
-    <div class="flex gap-3">
-      <GenericButton
-        label="Exlorar proyectos"
-        imgSrc={IconArrow.src}
-        href="#proyectos"
-        iconPosition="right"
-      />
-      <GenericButton
-        label="Exlorar proyectos"
-        imgSrc={IconMail.src}
-        href="#contacto"
-      />
-    </div>
-  </header>
+      <p class="opacity-80 text-xl mb-5">
+        Desarrollador autodidacta apasionado por diseñar APIs limpias,
+        interfaces fluidas y herramientas prácticas que resuelven problemas
+        reales con código mantenible.
+      </p>
+      <div class="flex gap-3">
+        <GenericButton
+          label="Exlorar proyectos"
+          imgSrc={IconArrow.src}
+          href="#proyectos"
+          iconPosition="right"
+        />
+        <GenericButton
+          label="Exlorar proyectos"
+          imgSrc={IconMail.src}
+          href="#contacto"
+        />
+      </div>
+    </header>
 
-  <!-- Columna derecha: tarjeta -->
-  <article class="bg-slate-800/50 border-slate-600 border-2 rounded-2xl p-6 flex flex-col gap-4 h-fit">
-    <h2 class="flex items-center gap-2">
-      <IconCoffe class="w-4.5 h-4.5 text-orange-400" />
-      <span class="font-bold">Cómo trabajo</span>
-    </h2>
-    <p class="text-sm opacity-60">
-      Aprendo leyendo documentación oficial, experimentando en proyectos reales
-      y cuidando cada detalle desde la arquitectura en backend hasta la
-      microinteracción en pantalla.
-    </p>
-    <hr class="opacity-25" />
-    <span class="text-xs text-sky-300 font-bold">Full-Stack · APIs · UI</span>
-  </article>
-</section>
+    <!-- Columna derecha: tarjeta -->
+    <article class="bg-slate-800/50 border-slate-600 border-2 rounded-2xl p-6 flex flex-col gap-4 h-fit">
+      <h2 class="flex items-center gap-2">
+        <IconCoffe class="w-4.5 h-4.5 text-orange-400" />
+        <span class="font-bold">Cómo trabajo</span>
+      </h2>
+      <p class="text-sm opacity-60">
+        Aprendo leyendo documentación oficial, experimentando en proyectos
+        reales y cuidando cada detalle desde la arquitectura en backend hasta la
+        microinteracción en pantalla.
+      </p>
+      <hr class="opacity-25" />
+      <span class="text-xs text-sky-300 font-bold">Full-Stack · APIs · UI</span>
+    </article>
+  </section>
+</main>
