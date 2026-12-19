@@ -1,5 +1,19 @@
 @import "tailwindcss";
 
-html {
-  scroll-behavior: smooth;
+@theme {
+  --font-sans: var(--font-instrument), system-ui, sans-serif;
+  --font-display: var(--font-wix), system-ui, sans-serif;
+  --font-mono: var(--font-code), monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
 }
