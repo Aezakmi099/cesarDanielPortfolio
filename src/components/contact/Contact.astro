@@ -1,0 +1,50 @@
+---
+import GenericButton from "../general/GenericButton.astro";
+import IconMail from "../../assets/mail.svg"
+import IconGitHub from "../../assets/gitHub.svg";
+import IconLinkedin from "../../assets/linkedin.svg";
+import SocialCard from "./SocialCard.astro";
+---
+
+<article class="w-full max-w-5xl mx-auto px-6 my-15">
+  <!-- Contenedor con borde y fondo -->
+  <div class="bg-slate-800/50 border border-slate-700/80 rounded-2xl p-8 md:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+    
+    <!-- Columna izquierda -->
+    <div class="max-w-lg">
+      <h3 class="text-3xl md:text-4xl font-bold text-slate-100 leading-tight">
+        ¿Charlamos sobre tu próximo proyecto?
+      </h3>
+      <p class="mt-4 text-slate-400 text-base leading-relaxed">
+        Si buscas a alguien curioso, con ganas de aportar en equipo y construir
+        soluciones claras, escríbeme directo.
+      </p>
+      <div class="mt-6">
+        <GenericButton
+          label="Enviar correo directo"
+          imgSrc={IconMail.src}
+          href="mailto:tu-correo@ejemplo.com"
+          bgColor="bg-sky-600"
+          bgHoverColor="hover:bg-sky-500"
+        />
+      </div>
+    </div>
+
+    <!-- Columna derecha: tarjetas sociales -->
+    <div class="flex flex-col gap-3 w-full lg:max-w-xs shrink-0">
+      <SocialCard
+        title="GitHub"
+        description="Código y contribuciones"
+        href="https://github.com/tu-usuario"
+        icon={IconGitHub}
+      />
+      <SocialCard
+        title="LinkedIn"
+        description="Perfil profesional"
+        href="https://linkedin.com/in/tu-usuario"
+        icon={IconLinkedin}
+        />
+    </div>
+
+  </div>
+</article>

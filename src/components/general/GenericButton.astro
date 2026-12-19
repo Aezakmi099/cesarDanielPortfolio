@@ -5,16 +5,26 @@ interface Props {
   imgAlt?: string;
   href?: string;
   iconPosition?: "left" | "right";
+  bgColor?: string;
+  bgHoverColor?: string;
 }
 
-const { label, imgAlt = "", imgSrc, href, iconPosition = "left" } = Astro.props;
+const {
+  label,
+  imgAlt = "",
+  imgSrc,
+  href,
+  iconPosition = "left",
+  bgColor = "bg-slate-800",
+  bgHoverColor = "hover:bg-slate-700",
+} = Astro.props;
 ---
 
 <a
   href={href}
   target="_blank"
   rel="noopener noreferrer"
-  class="inline-flex items-center gap-2.5 px-4 py-2 bg-slate-800 text-slate-100 border border-slate-600 rounded-[10px] text-lg font-semibold hover:bg-slate-700 hover:border-slate-500 hover:scale-105 active:bg-slate-900 transition-color transition-transform"
+  class={`${bgColor} ${bgHoverColor} inline-flex items-center gap-2.5 px-4 py-2  text-slate-100 border border-slate-600 rounded-[10px] text-lg font-semibold  hover:border-slate-500 hover:scale-105 active:bg-slate-900 transition-color transition-transform`}
 >
   {iconPosition == "left" && <img src={imgSrc} alt={imgAlt} class="w-5 h-5" />}
   <span>{label}</span>

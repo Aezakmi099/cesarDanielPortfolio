@@ -3,7 +3,8 @@ import Layout from "../layouts/Layout.astro";
 import Header from "../components/header/Header.astro";
 import Hero from "../components/hero/Hero.astro";
 import FeaturedProjects from "../components/featuredProjects/FeaturedProjects.astro";
-import ToolsSection from "../components/toolsSection/ToolsSection.astro";
+import Tools from "../components/toolsSection/Tools.astro";
+import Contact from "../components/contact/Contact.astro";
 ---
 
 <Layout title="Cesar Daniel Portfolio">
@@ -15,5 +16,9 @@ import ToolsSection from "../components/toolsSection/ToolsSection.astro";
     <FeaturedProjects />
   </div>
   <div class="w-full border-b-2 border-slate-800"></div>
-  <ToolsSection />
+  <Tools />
+  <div class="w-full border-b-2 border-slate-800"></div>
+  <div class="bg-[#0c1015]">
+    <Contact />
+  </div>
 </Layout>
