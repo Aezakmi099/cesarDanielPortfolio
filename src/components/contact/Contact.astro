@@ -12,14 +12,14 @@ import SocialCard from "./SocialCard.astro";
     
     <!-- Columna izquierda -->
     <div class="max-w-lg">
-      <h3 class="text-3xl md:text-4xl font-bold text-slate-100 leading-tight">
+      <h3 class="reveal text-3xl md:text-4xl font-bold text-slate-100 leading-tight" style="--delay: 0ms">
         ¿Charlamos sobre tu próximo proyecto?
       </h3>
-      <p class="mt-4 text-slate-400 text-base leading-relaxed">
+      <p class="reveal mt-4 text-slate-400 text-base leading-relaxed" style="--delay: 80ms">
         Si buscas a alguien curioso, con ganas de aportar en equipo y construir
         soluciones claras, escríbeme directo.
       </p>
-      <div class="mt-6">
+      <div class="reveal mt-6" style="--delay: 160ms">
         <GenericButton
           label="Enviar correo directo"
           imgSrc={IconMail.src}
@@ -32,18 +32,22 @@ import SocialCard from "./SocialCard.astro";
 
     <!-- Columna derecha: tarjetas sociales -->
     <div class="flex flex-col gap-3 w-full lg:max-w-xs shrink-0">
-      <SocialCard
-        title="GitHub"
-        description="Código y contribuciones"
-        href="https://github.com/dantescur"
-        icon={IconGitHub}
-      />
-      <SocialCard
-        title="LinkedIn"
-        description="Perfil profesional"
-        href="https://linkedin.com/cesardanielsaucedo"
-        icon={IconLinkedin}
+      <div class="reveal" style="--delay: 100ms">
+        <SocialCard
+          title="GitHub"
+          description="Código y contribuciones"
+          href="https://github.com/dantescur"
+          icon={IconGitHub}
         />
+      </div>
+      <div class="reveal" style="--delay: 200ms">
+        <SocialCard
+          title="LinkedIn"
+          description="Perfil profesional"
+          href="https://linkedin.com/cesardanielsaucedo"
+          icon={IconLinkedin}
+        />
+      </div>
     </div>
 
   </div>

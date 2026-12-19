@@ -10,21 +10,21 @@ import IconCheck from "../../assets/check.svg";
   <section id="home" class="grid grid-cols-1 md:grid-cols-[2fr_1fr] gap-8 mt-15 mb-15">
     <!-- Columna izquierda: presentacion -->
     <header class="flex flex-col gap-4">
-      <span class="flex justify-center items-center gap-1 bg-slate-800/50 border-slate-600 border-2 rounded-2xl p-2 w-fit text-xs">
+      <span class="animate-fade-up flex justify-center items-center gap-1 bg-slate-800/50 border-slate-600 border-2 rounded-2xl p-2 w-fit text-xs" style="--delay: 0ms">
         <IconCheck class="w-3.5 h-3.5 text-emerald-400" />
         Disponible para colaborar
       </span>
 
-      <h1 class="text-5xl font-bold mb-5 mt-5">
+      <h1 class="animate-fade-up text-5xl font-bold mb-5 mt-5" style="--delay: 100ms">
         Hola, soy <span class="text-blue-500">Cesar Daniel</span>.
       </h1>
 
-      <p class="opacity-80 text-xl mb-5">
+      <p class="animate-fade-up opacity-80 text-xl mb-5" style="--delay: 200ms">
         Desarrollador autodidacta apasionado por diseñar APIs limpias,
         interfaces fluidas y herramientas prácticas que resuelven problemas
         reales con código mantenible.
       </p>
-      <div class="flex gap-3">
+      <div class="animate-fade-up flex gap-3" style="--delay: 300ms">
         <GenericButton
           label="Exlorar proyectos"
           imgSrc={IconArrow.src}
@@ -40,7 +40,7 @@ import IconCheck from "../../assets/check.svg";
     </header>
 
     <!-- Columna derecha: tarjeta -->
-    <article class="bg-slate-800/50 border-slate-600 border-2 rounded-2xl p-6 flex flex-col gap-4 h-fit">
+    <article class="reveal bg-slate-800/50 border-slate-600 border-2 rounded-2xl p-6 flex flex-col gap-4 h-fit" style="--delay: 150ms">
       <h2 class="flex items-center gap-2">
         <IconCoffe class="w-4.5 h-4.5 text-orange-400" />
         <span class="font-bold">Cómo trabajo</span>
